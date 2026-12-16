@@ -1,0 +1,6 @@
+{
+  "name": "Cổng thông tin điện tử Trường Tiểu học số 1 Bình Sơn",
+  "description": "Cổng thông tin điện tử chính thức của Trường Tiểu học số 1 Bình Sơn - Nơi kết nối nhà trường, thầy cô, học sinh và phụ huynh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
